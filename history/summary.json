@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 394,
-    "timeDay": 395,
-    "timeWeek": 375,
-    "timeMonth": 397,
-    "timeYear": 428,
+    "timeDay": 248,
+    "timeWeek": 339,
+    "timeMonth": 394,
+    "timeYear": 427,
     "dailyMinutesDown": {
       "2026-05-08": 63,
       "2026-05-19": 37,
@@ -33,9 +33,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 493,
-    "timeDay": 511,
-    "timeWeek": 475,
-    "timeMonth": 505,
+    "timeDay": 537,
+    "timeWeek": 473,
+    "timeMonth": 506,
     "timeYear": 532,
     "dailyMinutesDown": {
       "2026-05-08": 58,
@@ -49,19 +49,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/polished-snowflake-9723.fly.dev.ico",
     "slug": "api-abaete-fest",
     "status": "down",
-    "uptime": "98.68%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 599,
-    "timeDay": 672,
-    "timeWeek": 663,
-    "timeMonth": 717,
+    "uptime": "98.67%",
+    "uptimeDay": "86.04%",
+    "uptimeWeek": "98.01%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.96%",
+    "time": 597,
+    "timeDay": 436,
+    "timeWeek": 576,
+    "timeMonth": 701,
     "timeYear": 489,
     "dailyMinutesDown": {
       "2026-01-06": 22,
-      "2026-12-27": 0
+      "2026-12-27": 201
     }
   }
 ]
